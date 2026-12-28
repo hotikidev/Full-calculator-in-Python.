@@ -2,7 +2,7 @@
 
 print("1.plus")
 print("2.less")
-print("3.divide")
+print("3.multip")
 
 choice = input("enter you choice : ")
 
